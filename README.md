@@ -1,5 +1,4 @@
-## Hey there 👋
-### I'm Vineet Tiwari
+## Hey there! 👋 I'm Vineet
 
 CS & AI undergrad (**IIT Guwahati** `B.S. Hons.` · **MITS Gwalior** `B.Tech`) building LLM serving engines, Agentic RAG systems, and multilingual NLP tools.
 
